@@ -1,0 +1,92 @@
+:root {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container-footer  {
+
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    margin-top: 160px;
+
+}
+.information-zara  {
+
+    max-width: 300px;
+    text-align: justify;
+
+}
+.container-contact {
+    font-size: 22px;
+   
+}
+.wrapper-customer  {
+
+    
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    
+    
+
+}
+
+.zaraIcon {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+}
+
+.customerIcon  {
+
+    width: 30px;
+    height: 30px;
+
+}
+
+.copyRightText {
+    margin-top: 40px;
+    border: 1px solid gray;
+    text-align: center;
+    padding: 10px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:900px){
+    .zaraIcon {
+        display: none;
+    }
+}
+
+
+
+
+
+
+@media (max-width:765px){
+    .container-footer {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .container-contact {
+        text-align: center;
+    }
+}
+
+

@@ -1,0 +1,155 @@
+:root {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container-searchBox  {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 80px 20px 0px 20px ;
+    gap: 40px;
+    
+ }
+
+
+
+.wrapper-search  {
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    border: 1px solid rgba(218, 212, 212, 0.616);
+    border-radius: 20px;
+    padding: 12px;
+
+}
+.searchImage  {
+    width: 60px;
+    height: 60px;
+    cursor: pointer;
+    
+
+}
+.closeIcon  {
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    
+
+}
+
+.title-collection {
+    text-align: center;
+    margin-top: 80px;
+
+}
+
+.container-collection {
+    margin: 50px;
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+    padding-top: 50px;
+
+
+}
+
+
+.container-category {
+    display: flex;
+    flex-direction: column; 
+    gap: 6px;
+    padding: 24px;
+    border: 1px solid rgba(221, 215, 215, 0.63);
+    box-shadow: 0px 0.75px 2px rgb(218, 198, 162);
+
+}
+
+.category {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.category-input {
+    width: 40px;
+    height: 60px;
+}
+
+.input-search {
+    width: 100%;
+    height: 100px;
+}
+
+.input-search:focus {
+    border: none;
+    outline: none;
+    padding: 10px;
+}
+
+.wrapper-search :focus {
+    border: 1px solid rgb(72, 68, 68);
+}
+
+
+
+.container-select {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 100px;
+    margin-bottom: 100px;
+
+}
+
+.select {
+    border: 1px solid rgba(128, 128, 128, 0.096);
+    padding: 20px;
+    box-shadow: 0px 0.75px 2px rgb(218, 198, 162);
+}
+
+.container-collection {
+    display: flex;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+
+.sideBar-collection{
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    font-size: 20px;
+
+}
+
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    width: 100%;      
+    margin: 0;        
+    padding: 0;
+    gap: 20px;
+    
+    
+}
+
+
+
+
+
+
+@media (max-width:765px){
+    .container-collection {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+}

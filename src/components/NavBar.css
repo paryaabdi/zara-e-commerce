@@ -1,0 +1,153 @@
+:root {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.container-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.titel {
+    font-size: 40px;
+
+}
+.wrapper-menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.menu-item {
+    font-size: 22px;
+}
+
+.menu-item:hover {
+    text-decoration: underline;
+    
+}
+
+.menu-icons {
+
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+}
+.icon {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+
+}
+
+.search-icon {
+    width: 100px;
+    height: 100px;
+    
+}
+
+.wrapperCartIcon {
+    display: flex;
+    align-items: center;
+}
+
+
+.container-shortMenu {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 1024px) {
+  .titel {
+    display: none;
+  }
+
+  .container-menu {
+    padding: 20px;
+  }
+  .adminPanel-button {
+    font-size: 18px;
+  }
+
+}
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .container-menu {
+    display: none;
+  }
+
+  .container-shortMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 20px;
+    background-color: rgb(251, 249, 249);
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.468);
+    max-width: 300px;    
+  }
+
+    .menuIcon {
+        width: 40px;
+        height: 40px;
+        cursor: pointer;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        align-items: flex-start;
+
+    }
+    
+    .adminPanel-button:hover {
+        background-color: rgba(234, 231, 231, 0.856);
+
+    }
+    .menu-icons {
+
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    
+    .search-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+
+
+
+
+}

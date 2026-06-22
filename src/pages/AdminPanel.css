@@ -1,0 +1,168 @@
+:root {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.containerAdminPanel {
+    display: flex;
+    align-items: flex-start;
+    gap: 100px;
+    margin: 120px;
+    justify-content: space-evenly;
+    width: 100%;
+}
+
+.sideBar-adminPanel {
+    display:flex;
+    flex-direction: column;
+    gap: 30px;
+    border: 1px solid rgba(199, 196, 196, 0.637);
+    padding: 12px;
+    cursor: pointer;
+    
+
+}
+
+.iconAdditem {
+    width:90px;
+    height:90px;
+}
+
+.containerAddItem {
+
+    display: flex;
+    align-items: center;
+
+}
+
+.icon-zara-adminPanel{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+.logOutButton {
+
+    background-color: rgb(167, 88, 240);
+    font-size: 22px;
+    padding: 14px;
+    border-radius: 22px;
+    color: white;
+
+}
+
+.logOutButton:hover {
+    background-color: rgb(151, 61, 236);
+}
+.containerAdminPanel-info{
+    width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    border: 1px solid rgba(228, 222, 222, 0.637);
+    padding: 20px;
+}
+
+.inputAdminPanel {
+   border: 1px solid black;
+   padding: 14px;
+
+
+}
+.wrapperCategory-Size {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.wrapperCategory {
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+.wrapperSelectSize {
+    display:flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.selectFilter {
+
+    border: 1px solid black;
+
+}
+.inputPrice {
+    border: 1px solid black;
+
+}
+
+
+.sizeItem {
+    border: 1px solid black;
+
+}
+
+.wrapper-size {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.sizeItem-AdminPanel{
+    
+    border: 1px solid rgba(204, 202, 202, 0.315);
+    padding: 20px;
+    width: 100px;
+}
+.AddItem {
+
+    background-color: green;
+    color: white;
+    padding: 14px;
+    border-radius: 20px;
+}
+
+
+
+
+
+
+
+
+@media(max-width:1025px){
+    .containerAdminPanel {
+        gap: 40px;
+        justify-content: center;
+        margin: auto;
+        margin-top: 100px;
+    }
+    .containerAdminPanel-info {
+        max-width: 500px;
+    }
+    h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+@media(max-width:765px){
+    .sideBar-adminPanel {
+        display: none;
+    }
+
+    .containerAdminPanel-info {
+        max-width: 400px;
+    }
+
+    .wrapper-size {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 45px;
+    }
+    .sizeItem-AdminPanel {
+        border: none;
+    }
+}
